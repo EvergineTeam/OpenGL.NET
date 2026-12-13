@@ -5,7 +5,7 @@ toolbox: 1.0.0
 package:
   id: Evergine.Bindings.OpenGL
   project: OpenGLGen/Evergine.Bindings.OpenGL/Evergine.Bindings.OpenGL.csproj
-  target-framework: net10.0
+  target-framework: net11.0
   runtime-identifier: ""
 
 upstream:
